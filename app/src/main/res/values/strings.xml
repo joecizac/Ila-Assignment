@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Ila Catalog</string>
+
+    <string name="txt_search">Search</string>
+    <string name="txt_loading">Loading…</string>
+    <string name="txt_stats">Statistics</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_list_icon">Category Icon</string>
+    <string name="cd_category_banner">Category Banner</string>
+    <string name="txt_label_page_item_count">Item Count in Current List:</string>
+    <string name="txt_label_page_top_chars">Top 3 Characters in Current List:</string>
+    <string name="txt_placeholder_empty_list">No items found</string>
+    <string name="txt_placeholder_no_data">No data</string>
+</resources>
